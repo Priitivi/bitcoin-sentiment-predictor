@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+.env.*
+*.env
+# Data
+data/raw/
+data/interim/
+data/processed/
+# Notebooks
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
